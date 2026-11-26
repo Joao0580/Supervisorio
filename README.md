@@ -1,189 +1,122 @@
-# 🛠️ Supervisório de Manutenção Industrial
+# 🏭 Supervisório de Manutenção Industrial
 
-**Da abertura à conclusão: acompanhe suas ordens de serviço em um só painel.**
+> Visibilidade em tempo real das Ordens de Serviço, do chão de fábrica ao painel de controle.
 
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
-![Licença: a definir](https://img.shields.io/badge/Licen%C3%A7a-a%20definir-lightgrey?style=flat-square)
-![Status: a informar](https://img.shields.io/badge/Status-a%20informar-lightgrey?style=flat-square)
+![Status](https://img.shields.io/badge/status-[EM%20USO%20/%20EM%20DESENVOLVIMENTO]-brightgreen)
+![Projeto](https://img.shields.io/badge/projeto-propriet%C3%A1rio-red)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?logo=googlesheets&logoColor=white)
+![Tecnologias](https://img.shields.io/badge/tecnologias-[AJUSTAR]-blue)
 
-**Status do projeto:** [INFORMAR STATUS DO PROJETO]
+---
 
-<!-- Atualize os badges de licença e status após preencher as informações. Adicione badges de outras tecnologias somente depois de confirmar seu uso. -->
+## 📌 Visão geral
 
-## Visão geral
+Em muitas fábricas, o acompanhamento da manutenção é feito de forma dispersa: pedidos informais, planilhas soltas e pouca visibilidade sobre o que está parado, o que está sendo atendido e o que já foi resolvido.
 
-A falta de visibilidade sobre as solicitações de manutenção dificulta o acompanhamento das demandas no chão de fábrica: quais equipamentos precisam de atendimento, quais ordens estão em execução e quais já foram concluídas?
+Este projeto resolve esse problema com um **supervisório de manutenção** que permite **abrir, acompanhar e finalizar Ordens de Serviço (OS) em tempo real**, mostrando de forma clara o status de cada ordem, o tempo decorrido e o panorama geral da manutenção.
 
-Este projeto é um **supervisório de manutenção industrial em Google Sheets** para abrir, acompanhar e finalizar Ordens de Serviço (OS), com visualização em tempo real do andamento das requisições.
+> 🔒 **Projeto proprietário.** Este repositório é apenas uma vitrine de portfólio. Veja a seção [Acesso e uso](#-acesso-e-uso).
 
-A aba **PAINEL** reúne indicadores, listas por status e os dados das OS ativas. A aba **BASE** mantém os dados brutos e o histórico das ordens de serviço.
-
-**Demonstração ou modelo da planilha:** [LINK]
-
-> O uso de Google Forms e Google Apps Script ainda precisa ser confirmado: [CONFIRMAR TECNOLOGIAS E SUAS FUNÇÕES].
+---
 
 ## 🎬 Demonstração
 
-Os exemplos abaixo apresentam o ciclo de uma OS e a visão geral do painel.
+### 1. Nova OS chegando (Pendente)
+![Nova OS aparecendo como pendente](./assets/01-os-pendente.gif) <!-- trocar pelo GIF correto -->
 
-<!--
-Preparação dos GIFs:
-1. Crie uma pasta assets na mesma pasta do README.md.
-2. Identifique o conteúdo de cada animação e renomeie os arquivos:
-   - 01-os-pendente.gif
-   - 02-os-atuando.gif
-   - 03-os-concluida.gif
-   - 04-visao-geral.gif
-3. Confira a correspondência dos quatro arquivos originais:
-   Video-Project-3.gif, Video-Project-3-_1_.gif,
-   Video-Project-5.gif e Video-Project-6.gif.
-4. Remova os comentários de troca após validar as animações.
--->
+*Uma nova OS entra como **PENDENTE** (vermelho), o cronômetro começa a correr e o contador de pendentes aumenta.*
 
-### 1. Chegada de uma nova OS
+### 2. OS em atendimento (Atuando)
+![OS passando para atuando](./assets/02-os-atuando.gif) <!-- trocar pelo GIF correto -->
 
-![Nova OS com status PENDENTE em vermelho no painel](./assets/01-os-pendente.gif) <!-- trocar pelo GIF correto -->
+*Com o mantenedor atribuído, a OS passa para **ATUANDO** (amarelo) e contadores e percentuais se atualizam.*
 
-*Uma nova requisição aparece como PENDENTE, com o cronômetro em execução e o aumento do contador de pendências.*
+### 3. OS concluída
+![OS concluída](./assets/03-os-concluida.gif) <!-- trocar pelo GIF correto -->
 
-### 2. Atendimento em andamento
-
-![OS com mantenedor atribuído e status ATUANDO em amarelo](./assets/02-os-atuando.gif) <!-- trocar pelo GIF correto -->
-
-*Com o mantenedor atribuído, a OS passa para ATUANDO e os contadores e percentuais são atualizados.*
-
-### 3. Conclusão da OS
-
-![Conclusão de uma OS e atualização dos indicadores do painel](./assets/03-os-concluida.gif) <!-- trocar pelo GIF correto -->
-
-*A OS deixa a tabela ativa, aumenta a contagem de concluídas e tem seu número incluído na lista de requisições concluídas.*
+*Ao ser concluída, a OS sai da tabela ativa, o contador de **Concluídos** aumenta e o número da requisição entra na lista de concluídas.*
 
 ### 4. Visão geral do painel
+![Visão geral do painel de controle](./assets/04-visao-geral.gif) <!-- trocar pelo GIF correto -->
 
-![Visão geral do supervisório de manutenção industrial](./assets/04-visao-geral.gif) <!-- trocar pelo GIF correto -->
+*Panorama completo do painel de controle com contadores, listas por status e tabela de OS em andamento.*
 
-*O painel reúne indicadores, listas de requisições por status, ordens ativas e acesso ao relatório de OS.*
+---
 
-## Funcionalidades
+## ✨ Funcionalidades
 
-- 📊 **Indicadores de manutenção:** contadores de OS pendentes, em atendimento, concluídas e total, acompanhados de percentuais e barras coloridas por status.
-- 🔎 **Requisições agrupadas:** listas dos números de requisição separadas por status.
-- 📋 **Tabela de OS ativas:** visualização dos dados necessários para acompanhar cada atendimento.
-- ⏱️ **Cronômetro automático por OS:** tempo decorrido no formato `0d 00:02:08`.
-- 🚦 **Identificação visual dos status:** vermelho para PENDENTE, amarelo para ATUANDO e verde para CONCLUÍDO.
-- 📄 **Relatório de OS:** botão dedicado à geração do relatório das ordens de serviço.
-- 🗂️ **Histórico centralizado:** armazenamento dos dados brutos e das OS na aba BASE.
+- 📊 **Painel de controle** com contadores de OS **Pendente**, **Atuando**, **Concluído** e **Total**, cada um com percentual e barra colorida
+- 🎨 **Cores por status:** 🔴 pendente, 🟡 atuando, 🟢 concluído
+- 📋 **Listas de requisições** agrupadas por status
+- 🗂️ **Tabela de OS em andamento** com REQ, data/hora, solicitante, setor, equipamento, descrição do problema, mantenedor e status
+- ⏱️ **Cronômetro automático** por OS, mostrando o tempo decorrido (ex.: `0d 00:02:08`)
+- 📄 **Relatório de OS** gerado por botão no painel
+- 🗄️ **Histórico completo** de todas as OS guardado em uma aba de base de dados
 
-### Dados exibidos na tabela ativa
+---
 
-| Campo | Informação |
-| --- | --- |
-| REQ | Número da requisição |
-| Carimbo de data/hora | Data e hora registradas para a solicitação |
-| Nome do solicitante | Identificação de quem abriu a OS |
-| Setor | Setor relacionado à solicitação |
-| Equipamento | Equipamento informado na OS |
-| Descrição do problema | Problema relatado pelo solicitante |
-| Mantenedor | Responsável atribuído ao atendimento |
-| Status | Situação atual da OS |
-| Cronômetro | Tempo decorrido exibido para a OS |
+## 🔄 Como funciona
 
-## ⚙️ Como funciona
+O ciclo de vida de uma OS tem três etapas:
 
-**🔴 PENDENTE → 🟡 ATUANDO → 🟢 CONCLUÍDO**
+```mermaid
+flowchart LR
+    A([Solicitante abre a requisição]) --> B[🔴 PENDENTE]
+    B -->|Mantenedor atribuído| C[🟡 ATUANDO]
+    C -->|OS finalizada| D[🟢 CONCLUÍDO]
+    D --> E([Sai da tabela ativa e entra na contagem de concluídos])
+```
 
-| Etapa | O que acontece | Efeito no painel |
-| --- | --- | --- |
-| **PENDENTE** | O solicitante abre uma requisição. | A OS aparece na tabela ativa, com destaque vermelho e cronômetro em execução. A contagem de pendentes é atualizada. |
-| **ATUANDO** | Um mantenedor é atribuído e a OS passa para atendimento. | O status fica amarelo, e os indicadores e as listas refletem a mudança. |
-| **CONCLUÍDO** | O atendimento é finalizado. | A OS sai da tabela ativa, passa a integrar a contagem de concluídas e aparece na lista de requisições concluídas. |
+1. **Abertura:** o solicitante abre a requisição e a OS entra como **Pendente**. *Como as OS são abertas: [FORMULÁRIO / DIGITAÇÃO MANUAL / OUTRO]*
+2. **Atendimento:** um mantenedor é atribuído e a OS passa para **Atuando**. *[DESCREVER como o mantenedor é atribuído]*
+3. **Conclusão:** ao ser finalizada, a OS sai da tabela ativa e passa para a contagem de **Concluídos**. *[DESCREVER como a OS é finalizada]*
 
-O histórico das ordens de serviço fica armazenado na aba **BASE**.
+Durante todo o ciclo, o cronômetro mostra há quanto tempo cada OS está aberta.
 
-### Procedimentos operacionais
+---
 
-- **Abertura de OS:** [FORMULÁRIO / DIGITAÇÃO MANUAL / OUTRO]
-- **Atribuição do mantenedor:** [DESCREVER]
-- **Finalização da OS:** [DESCREVER]
-- **Geração do relatório:** [DESCREVER]
-- **Formato do relatório:** [DESCREVER — PDF, PLANILHA OU OUTRO]
-- **Referência de início e regra de encerramento do cronômetro:** [DESCREVER]
-- **Mecanismo e frequência de atualização do painel:** [DESCREVER]
+## 🧾 Visão da planilha
 
-## Estrutura da planilha
+| Aba | O que faz |
+|---|---|
+| **PAINEL** | Painel de controle: contadores e percentuais por status, listas de requisições, tabela de OS em andamento com cronômetro e botão de relatório |
+| **BASE** | Histórico e dados brutos de todas as OS registradas |
 
-| Aba | Finalidade | Conteúdo |
-| --- | --- | --- |
-| **PAINEL** | Acompanhar a situação da manutenção. | Contadores, percentuais, barras por status, listas de requisições, tabela de OS ativas, cronômetros e botão **Relatório de OS**. |
-| **BASE** | Armazenar os registros das ordens de serviço. | Dados brutos e histórico de todas as OS. |
+**Relatório de OS:** [DESCREVER como o relatório é gerado e em que formato]
 
-## 🚀 Como instalar e usar
+---
 
-### Preparação
+## 🛠️ Tecnologias utilizadas
 
-1. **Acesse a demonstração ou o modelo da planilha.**  
-   Link: [](https://docs.google.com/spreadsheets/d/1dXLN3grWKeStdwWQfBYL_hHtlB_8AJS1MB_oO4I5byU/edit?usp=sharing)]]
+- [Google Sheets, Google Forms, Google Apps Script: CONFIRMAR/AJUSTAR]
+- [OUTRAS TECNOLOGIAS, SE HOUVER]
 
-2. **Crie sua cópia seguindo as instruções do projeto.**  
-   Procedimento para copiar o modelo: [DESCREVER]
+**Contexto de uso:** [DESCREVER OU OMITIR]
 
-3. **Confira os requisitos de acesso.**  
-   Conta, permissões e compartilhamento necessários: [DESCREVER]
+---
 
-4. **Realize a configuração inicial.**  
-   Configurações da planilha e de eventuais integrações: [DESCREVER]  
-   Caso Google Forms ou Google Apps Script façam parte do projeto, documente aqui os vínculos, as autorizações e as etapas necessárias: [DESCREVER / NÃO SE APLICA]
+## 🔐 Acesso e uso
 
-### Operação
+Este é um **projeto proprietário**, apresentado aqui **somente como demonstração de portfólio**.
 
-5. **Abra uma OS.**  
-   Método de abertura: [FORMULÁRIO / DIGITAÇÃO MANUAL / OUTRO]  
-   Instruções de preenchimento: [DESCREVER]
+- A planilha e o código **não estão disponíveis** para cópia ou redistribuição
+- Este repositório **não contém instruções de instalação ou replicação**
 
-6. **Acompanhe a requisição na aba PAINEL.**  
-   Localize o número da REQ e confira o status **PENDENTE**, os dados da solicitação e o cronômetro.
+Se você é de uma **empresa**, é **recrutador(a)** ou tem interesse em uma solução semelhante para o seu **negócio**, entre em contato. Será um prazer conversar!
 
-7. **Atribua o mantenedor e inicie o atendimento.**  
-   Procedimento: [DESCREVER]  
-   Confira a mudança para **ATUANDO** e a atualização dos indicadores.
+---
 
-8. **Finalize a OS após o atendimento.**  
-   Procedimento: [DESCREVER]  
-   Confira sua saída da tabela ativa e sua inclusão na contagem e na lista de concluídas.
-
-9. **Consulte o histórico ou gere um relatório.**  
-   Utilize a aba **BASE** para consultar os registros e o botão **Relatório de OS** para gerar o relatório.  
-   Etapas de geração e formato de saída: [DESCREVER]
-
-## Tecnologias utilizadas
-
-| Tecnologia | Aplicação no projeto |
-| --- | --- |
-| **Google Sheets** | Interface do supervisório, painel de acompanhamento e armazenamento dos registros nas abas PAINEL e BASE. |
-| **[CONFIRMAR: Google Forms]** | [DESCREVER A FUNÇÃO OU REMOVER SE NÃO FOR UTILIZADO] |
-| **[CONFIRMAR: Google Apps Script]** | [DESCREVER A FUNÇÃO OU REMOVER SE NÃO FOR UTILIZADO] |
-| **[OUTRAS TECNOLOGIAS, SE HOUVER]** | [DESCREVER OU REMOVER] |
-
-**Lista final de tecnologias:** [Google Sheets, Apps Script, etc.]
-
-## Possíveis melhorias futuras
-
-As sugestões abaixo são possibilidades de evolução; não representam funcionalidades já implementadas nem um compromisso de entrega.
-
-- [ ] Classificar OS por prioridade ou criticidade.
-- [ ] Adicionar filtros por setor, equipamento, mantenedor e período.
-- [ ] Notificar responsáveis sobre novas requisições e mudanças de status.
-- [ ] Incluir indicadores de tempo de espera e duração dos atendimentos.
-- [ ] Permitir o registro de observações e evidências da manutenção.
-- [ ] Criar análises de recorrência de falhas por equipamento.
-- [ ] Ampliar a documentação de configuração e uso.
-
-## Autor e licença
+## 👤 Autor e contato
 
 **João Victor Olinto Bernardo**
 
-- **Contato:** joaobernardo0590@gmail.com
+- GitHub: [LINK DO GITHUB]
+- LinkedIn: [LINK DO LINKEDIN]
+- E-mail: [E-MAIL]
 
-**Licença:** [MIT / outra]
+---
 
-<!-- Após definir a licença, inclua o arquivo LICENSE no repositório e atualize o badge no início deste README. -->
+## 📜 Licença
+
+© 2026 João Victor Olinto Bernardo. Todos os direitos reservados.
+Este repositório é apenas para demonstração; é proibida a cópia, redistribuição ou uso comercial sem autorização.
