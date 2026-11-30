@@ -5,7 +5,8 @@
 ![Status](https://img.shields.io/badge/status-[EM%20USO%20/%20EM%20DESENVOLVIMENTO]-brightgreen)
 ![Projeto](https://img.shields.io/badge/projeto-propriet%C3%A1rio-red)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?logo=googlesheets&logoColor=white)
-![Tecnologias](https://img.shields.io/badge/tecnologias-[AJUSTAR]-blue)
+![Apps Script](https://img.shields.io/badge/Apps%20Script-4285F4?logo=google&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
 ---
 
