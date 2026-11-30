@@ -82,7 +82,11 @@ Durante todo o ciclo, o cronômetro mostra há quanto tempo cada OS está aberta
 | **PAINEL** | Painel de controle: contadores e percentuais por status, listas de requisições, tabela de OS em andamento com cronômetro e botão de relatório |
 | **BASE** | Histórico e dados brutos de todas as OS registradas |
 
-**Relatório de OS:** [DESCREVER como o relatório é gerado e em que formato]
+**Relatório de OS:** [Relatório de Ordem de Serviço: gerado sob demanda por meio do Supervisório de Manutenção, utilizando Google Apps Script. O usuário informa o número da requisição, e o sistema verifica sua existência e se o status está como ENCERRADO. Após a validação, consulta as abas BASE e Checkout do Google Sheets, recupera os dados da solicitação e utiliza o checkout mais recente para compor o relatório.
+
+O documento reúne informações do solicitante, setor, máquina, responsável pela execução, local e modo da falha, componentes defeituosos, ação executada e observações. Também calcula o tempo total de atendimento com base na data de abertura e na data do checkout mais recente.
+
+Formato de saída: arquivo PDF, gerado automaticamente pelo Google Apps Script.]
 
 ---
 
