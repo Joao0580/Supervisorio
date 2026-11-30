@@ -32,7 +32,7 @@ Este projeto resolve esse problema com um **supervisório de manutenção** que 
 *Com o mantenedor atribuído, a OS passa para **ATUANDO** (amarelo) e contadores e percentuais se atualizam.*
 
 ### 3. OS concluída
-![OS concluída](./assets/check-in.gif) <!-- trocar pelo GIF correto -->
+![OS concluída](./assets/check-out.gif) <!-- trocar pelo GIF correto -->
 
 *Ao ser concluída, a OS sai da tabela ativa, o contador de **Concluídos** aumenta e o número da requisição entra na lista de concluídas.*
 
