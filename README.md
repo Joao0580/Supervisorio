@@ -67,9 +67,13 @@ flowchart LR
     D --> E([Sai da tabela ativa e entra na contagem de concluídos])
 ```
 
-1. **Abertura:** o solicitante abre a requisição e a OS entra como **Pendente**. *Como as OS são abertas: [FORMULÁRIO / DIGITAÇÃO MANUAL / OUTRO]*
-2. **Atendimento:** um mantenedor é atribuído e a OS passa para **Atuando**. *[DESCREVER como o mantenedor é atribuído]*
-3. **Conclusão:** ao ser finalizada, a OS sai da tabela ativa e passa para a contagem de **Concluídos**. *[DESCREVER como a OS é finalizada]*
+### Fluxo de funcionamento das Ordens de Serviço (OS)
+
+1. **Abertura:** o solicitante registra uma nova requisição por meio de um **Google Forms**, informando os dados necessários, como solicitante, setor, máquina e descrição do problema. As informações são armazenadas automaticamente na aba `BASE` do Google Sheets, e a OS recebe o status **Pendente**.
+
+2. **Atendimento:** o mantenedor acessa o formulário de **Check-in**, informa o número da requisição e registra seu nome como responsável pelo atendimento. O sistema atualiza o supervisório, identificando o mantenedor atribuído e alterando o status da OS para **Atuando**.
+
+3. **Conclusão:** após executar a atividade, o mantenedor preenche o formulário de **Check-out**, registrando a ação realizada, observações, local e modo da falha e componentes envolvidos. O sistema atualiza os registros e, quando a OS é finalizada, altera seu status para **Encerrado**, removendo-a da tabela de solicitações ativas e contabilizando-a entre as OS concluídas.
 
 Durante todo o ciclo, o cronômetro mostra há quanto tempo cada OS está aberta.
 
