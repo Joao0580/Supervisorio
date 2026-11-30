@@ -45,6 +45,21 @@ Este projeto resolve esse problema com um **supervisório de manutenção** que 
 
 ---
 
+## 🧪 Teste o sistema
+
+Esta é uma **versão de demonstração**, com dados fictícios. Você pode abrir uma OS e acompanhar o fluxo completo:
+
+| Etapa | Link |
+|---|---|
+| 1. Abrir uma OS | [Formulário de abertura](https://docs.google.com/forms/d/e/1FAIpQLSeGaQM_aZdR2eS3zGVa6tUKa9NrGzQL1-rc1qfmWzY7BR8yiw/viewform?usp=header) |
+| 2. Assumir o atendimento | [Formulário de Check-in](https://docs.google.com/forms/d/e/1FAIpQLSevflcH7lEJOwYY-SewAbFZN51xrwiBPbJEVRavFlO4wG_MYQ/viewform?usp=header) |
+| 3. Finalizar a OS | [Formulário de Check-out](https://docs.google.com/forms/d/e/1FAIpQLSfzfpVtRlLoygjNn9W69xK9CaNZSmYus2vAPUt-E3AuBYI02Q/viewform?usp=header) |
+| Acompanhar tudo | [Painel (somente leitura)](https://docs.google.com/spreadsheets/d/1dXLN3grWKeStdwWQfBYL_hHtlB_8AJS1MB_oO4I5byU/edit?usp=sharing) |
+
+> ⚠️ Os dados enviados são de teste e podem ser apagados a qualquer momento. Não informe dados pessoais ou reais.
+
+---
+
 ## ✨ Funcionalidades
 
 - 📊 **Painel de controle** com contadores de OS **Pendente**, **Atuando**, **Concluído** e **Total**, cada um com percentual e barra colorida
