@@ -11,15 +11,6 @@
 
 ---
 
-## 🛠️ Tecnologias utilizadas
-
-- **Google Forms:** abertura de OS, check-in e check-out
-- **Google Sheets:** painel de controle (aba PAINEL) e banco de dados (aba BASE)
-- **Google Apps Script / JavaScript:** automação do fluxo, cronômetro e geração do relatório em PDF
-
-**Contexto de uso:** Esse sistema pode ser usado em diversos contextos, como controle de manutenção, controle de produção entre outros.
----
-
 ## 📌 Visão geral
 
 Em muitas fábricas, o acompanhamento da manutenção é feito de forma dispersa: pedidos informais, planilhas soltas e pouca visibilidade sobre o que está parado, o que está sendo atendido e o que já foi resolvido.
@@ -33,12 +24,12 @@ Este projeto resolve esse problema com um **supervisório de manutenção** que 
 ## 🎬 Demonstração
 
 ### 1. Nova OS chegando (Pendente)
-![Nova OS aparecendo como pendente](./assets/abertReq.gif) 
+![Nova OS aparecendo como pendente](./assets/abertReq.gif)
 
 *Uma nova OS entra como **PENDENTE** (vermelho), o cronômetro começa a correr e o contador de pendentes aumenta.*
 
 ### 2. OS em atendimento (Atuando)
-![OS passando para atuando](./assets/check-in.gif) 
+![OS passando para atuando](./assets/check-in.gif)
 
 *Com o mantenedor atribuído, a OS passa para **ATUANDO** (amarelo) e contadores e percentuais se atualizam.*
 
@@ -48,7 +39,7 @@ Este projeto resolve esse problema com um **supervisório de manutenção** que 
 *Ao ser concluída, a OS sai da tabela ativa, o contador de **Concluídos** aumenta e o número da requisição entra na lista de concluídas.*
 
 ### 4. Relatório de OS
-![Relatório de OS](./assets/relatório.gif) 
+![Relatório de OS](./assets/relatorio.gif)
 
 *Relatório de OS com informações completas para controle de processos.*
 
@@ -78,13 +69,13 @@ flowchart LR
     D --> E([Sai da tabela ativa e entra na contagem de concluídos])
 ```
 
-### Fluxo de funcionamento das Ordens de Serviço (OS)
+> ℹ️ **Nomenclatura:** o status é registrado como **Encerrado** nos formulários e na base de dados, e exibido como **Concluído** no painel.
 
 1. **Abertura:** o solicitante registra uma nova requisição por meio de um **Google Forms**, informando os dados necessários, como solicitante, setor, máquina e descrição do problema. As informações são armazenadas automaticamente na aba `BASE` do Google Sheets, e a OS recebe o status **Pendente**.
 
 2. **Atendimento:** o mantenedor acessa o formulário de **Check-in**, informa o número da requisição e registra seu nome como responsável pelo atendimento. O sistema atualiza o supervisório, identificando o mantenedor atribuído e alterando o status da OS para **Atuando**.
 
-3. **Conclusão:** após executar a atividade, o mantenedor preenche o formulário de **Check-out**, registrando a ação realizada, observações, local e modo da falha e componentes envolvidos. O sistema atualiza os registros e, quando a OS é finalizada, altera seu status para **Encerrado**, removendo-a da tabela de solicitações ativas e contabilizando-a entre as OS concluídas.
+3. **Conclusão:** após executar a atividade, o mantenedor preenche o formulário de **Check-out**, registrando a ação realizada, observações, local e modo da falha e componentes envolvidos. O sistema atualiza os registros e, quando a OS é finalizada, altera seu status para **Encerrado** no registro, removendo-a da tabela de solicitações ativas e contabilizando-a como **Concluída** no painel.
 
 Durante todo o ciclo, o cronômetro mostra há quanto tempo cada OS está aberta.
 
@@ -97,11 +88,21 @@ Durante todo o ciclo, o cronômetro mostra há quanto tempo cada OS está aberta
 | **PAINEL** | Painel de controle: contadores e percentuais por status, listas de requisições, tabela de OS em andamento com cronômetro e botão de relatório |
 | **BASE** | Histórico e dados brutos de todas as OS registradas |
 
-**Relatório de OS:** Relatório de Ordem de Serviço: gerado sob demanda por meio do Supervisório de Manutenção, utilizando Google Apps Script. O usuário informa o número da requisição, e o sistema verifica sua existência e se o status está como ENCERRADO. Após a validação, consulta as abas BASE e Checkout do Google Sheets, recupera os dados da solicitação e utiliza o checkout mais recente para compor o relatório.
+**Relatório de OS:** gerado sob demanda pelo Google Apps Script. O usuário informa o número da requisição e o sistema verifica se ela existe e está com status ENCERRADO na base de dados. Depois, consulta as abas BASE e Checkout, recupera os dados da solicitação e usa o checkout mais recente para compor o relatório.
 
 O documento reúne informações do solicitante, setor, máquina, responsável pela execução, local e modo da falha, componentes defeituosos, ação executada e observações. Também calcula o tempo total de atendimento com base na data de abertura e na data do checkout mais recente.
 
 Formato de saída: arquivo PDF, gerado automaticamente pelo Google Apps Script.
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+- **Google Forms:** abertura de OS, check-in e check-out
+- **Google Sheets:** painel de controle (aba PAINEL) e banco de dados (aba BASE)
+- **Google Apps Script / JavaScript:** automação do fluxo, cronômetro e geração do relatório em PDF
+
+**Contexto de uso:** Esse sistema pode ser usado em diversos contextos, como controle de manutenção, controle de produção entre outros.
 
 ---
 
@@ -120,7 +121,7 @@ Se você é de uma **empresa**, é **recrutador(a)** ou tem interesse em uma sol
 
 **João Victor Olinto Bernardo**
 
-- - LinkedIn: [João Victor Olinto Bernardo](https://www.linkedin.com/in/joãobernardo0590)
+- LinkedIn: [João Victor Olinto Bernardo](https://www.linkedin.com/in/joãobernardo0590)
 - E-mail: joaobernardo0590@gmail.com
 
 ---
