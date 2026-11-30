@@ -36,10 +36,10 @@ Este projeto resolve esse problema com um **supervisório de manutenção** que 
 
 *Ao ser concluída, a OS sai da tabela ativa, o contador de **Concluídos** aumenta e o número da requisição entra na lista de concluídas.*
 
-### 4. Visão geral do painel
-![Visão geral do painel de controle](./assets/04-visao-geral.gif) <!-- trocar pelo GIF correto -->
+### 4. Relatório de OS
+![Relatório de OS](./assets/relatório.gif) <!-- trocar pelo GIF correto -->
 
-*Panorama completo do painel de controle com contadores, listas por status e tabela de OS em andamento.*
+*Relatório de OS com informações completas para controle de processos.*
 
 ---
 
@@ -88,10 +88,9 @@ Durante todo o ciclo, o cronômetro mostra há quanto tempo cada OS está aberta
 
 ## 🛠️ Tecnologias utilizadas
 
-- [Google Sheets, Google Forms, Google Apps Script: CONFIRMAR/AJUSTAR]
-- [OUTRAS TECNOLOGIAS, SE HOUVER]
+- [Google Sheets, Google Forms, Google Apps Script, JavaScript]
 
-**Contexto de uso:** [DESCREVER OU OMITIR]
+**Contexto de uso:** Esse sistema pode ser usado em diversos contextos, como controle de manutenção, controle de produção entre outros.
 
 ---
 
@@ -110,9 +109,8 @@ Se você é de uma **empresa**, é **recrutador(a)** ou tem interesse em uma sol
 
 **João Victor Olinto Bernardo**
 
-- GitHub: [LINK DO GITHUB]
-- LinkedIn: [LINK DO LINKEDIN]
-- E-mail: [E-MAIL]
+- LinkedIn: www.linkedin.com/in/joãobernardo0590
+- E-mail: joaobernardo0590@gmail.com
 
 ---
 
