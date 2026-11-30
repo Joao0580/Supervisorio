@@ -2,7 +2,7 @@
 
 > Visibilidade em tempo real das Ordens de Serviço, do chão de fábrica ao painel de controle.
 
-![Status](https://img.shields.io/badge/status-[EM%20USO%20/%20EM%20DESENVOLVIMENTO]-brightgreen)
+![Status](https://img.shields.io/badge/status-finalizado-brightgreen)
 ![Projeto](https://img.shields.io/badge/projeto-propriet%C3%A1rio-red)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?logo=googlesheets&logoColor=white)
 ![Apps Script](https://img.shields.io/badge/Apps%20Script-4285F4?logo=google&logoColor=white)
