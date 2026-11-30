@@ -4,10 +4,20 @@
 
 ![Status](https://img.shields.io/badge/status-finalizado-brightgreen)
 ![Projeto](https://img.shields.io/badge/projeto-propriet%C3%A1rio-red)
+![Google Forms](https://img.shields.io/badge/Google%20Forms-7248B9?logo=googleforms&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?logo=googlesheets&logoColor=white)
 ![Apps Script](https://img.shields.io/badge/Apps%20Script-4285F4?logo=google&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
+---
+
+## 🛠️ Tecnologias utilizadas
+
+- **Google Forms:** abertura de OS, check-in e check-out
+- **Google Sheets:** painel de controle (aba PAINEL) e banco de dados (aba BASE)
+- **Google Apps Script / JavaScript:** automação do fluxo, cronômetro e geração do relatório em PDF
+
+**Contexto de uso:** Esse sistema pode ser usado em diversos contextos, como controle de manutenção, controle de produção entre outros.
 ---
 
 ## 📌 Visão geral
@@ -23,22 +33,22 @@ Este projeto resolve esse problema com um **supervisório de manutenção** que 
 ## 🎬 Demonstração
 
 ### 1. Nova OS chegando (Pendente)
-![Nova OS aparecendo como pendente](./assets/abertReq.gif) <!-- trocar pelo GIF correto -->
+![Nova OS aparecendo como pendente](./assets/abertReq.gif) 
 
 *Uma nova OS entra como **PENDENTE** (vermelho), o cronômetro começa a correr e o contador de pendentes aumenta.*
 
 ### 2. OS em atendimento (Atuando)
-![OS passando para atuando](./assets/check-in.gif) <!-- trocar pelo GIF correto -->
+![OS passando para atuando](./assets/check-in.gif) 
 
 *Com o mantenedor atribuído, a OS passa para **ATUANDO** (amarelo) e contadores e percentuais se atualizam.*
 
 ### 3. OS concluída
-![OS concluída](./assets/check-out.gif) <!-- trocar pelo GIF correto -->
+![OS concluída](./assets/check-out.gif)
 
 *Ao ser concluída, a OS sai da tabela ativa, o contador de **Concluídos** aumenta e o número da requisição entra na lista de concluídas.*
 
 ### 4. Relatório de OS
-![Relatório de OS](./assets/relatório.gif) <!-- trocar pelo GIF correto -->
+![Relatório de OS](./assets/relatório.gif) 
 
 *Relatório de OS com informações completas para controle de processos.*
 
@@ -87,19 +97,11 @@ Durante todo o ciclo, o cronômetro mostra há quanto tempo cada OS está aberta
 | **PAINEL** | Painel de controle: contadores e percentuais por status, listas de requisições, tabela de OS em andamento com cronômetro e botão de relatório |
 | **BASE** | Histórico e dados brutos de todas as OS registradas |
 
-**Relatório de OS:** [Relatório de Ordem de Serviço: gerado sob demanda por meio do Supervisório de Manutenção, utilizando Google Apps Script. O usuário informa o número da requisição, e o sistema verifica sua existência e se o status está como ENCERRADO. Após a validação, consulta as abas BASE e Checkout do Google Sheets, recupera os dados da solicitação e utiliza o checkout mais recente para compor o relatório.
+**Relatório de OS:** Relatório de Ordem de Serviço: gerado sob demanda por meio do Supervisório de Manutenção, utilizando Google Apps Script. O usuário informa o número da requisição, e o sistema verifica sua existência e se o status está como ENCERRADO. Após a validação, consulta as abas BASE e Checkout do Google Sheets, recupera os dados da solicitação e utiliza o checkout mais recente para compor o relatório.
 
 O documento reúne informações do solicitante, setor, máquina, responsável pela execução, local e modo da falha, componentes defeituosos, ação executada e observações. Também calcula o tempo total de atendimento com base na data de abertura e na data do checkout mais recente.
 
-Formato de saída: arquivo PDF, gerado automaticamente pelo Google Apps Script.]
-
----
-
-## 🛠️ Tecnologias utilizadas
-
-- [Google Sheets, Google Forms, Google Apps Script, JavaScript]
-
-**Contexto de uso:** Esse sistema pode ser usado em diversos contextos, como controle de manutenção, controle de produção entre outros.
+Formato de saída: arquivo PDF, gerado automaticamente pelo Google Apps Script.
 
 ---
 
@@ -118,7 +120,7 @@ Se você é de uma **empresa**, é **recrutador(a)** ou tem interesse em uma sol
 
 **João Victor Olinto Bernardo**
 
-- LinkedIn: www.linkedin.com/in/joãobernardo0590
+- - LinkedIn: [João Victor Olinto Bernardo](https://www.linkedin.com/in/joãobernardo0590)
 - E-mail: joaobernardo0590@gmail.com
 
 ---
