@@ -22,17 +22,17 @@ Este projeto resolve esse problema com um **supervisório de manutenção** que 
 ## 🎬 Demonstração
 
 ### 1. Nova OS chegando (Pendente)
-![Nova OS aparecendo como pendente](./assets/01-os-pendente.gif) <!-- trocar pelo GIF correto -->
+![Nova OS aparecendo como pendente](./assets/abertReq.gif) <!-- trocar pelo GIF correto -->
 
 *Uma nova OS entra como **PENDENTE** (vermelho), o cronômetro começa a correr e o contador de pendentes aumenta.*
 
 ### 2. OS em atendimento (Atuando)
-![OS passando para atuando](./assets/02-os-atuando.gif) <!-- trocar pelo GIF correto -->
+![OS passando para atuando](./assets/check-in.gif) <!-- trocar pelo GIF correto -->
 
 *Com o mantenedor atribuído, a OS passa para **ATUANDO** (amarelo) e contadores e percentuais se atualizam.*
 
 ### 3. OS concluída
-![OS concluída](./assets/03-os-concluida.gif) <!-- trocar pelo GIF correto -->
+![OS concluída](./assets/check-in.gif) <!-- trocar pelo GIF correto -->
 
 *Ao ser concluída, a OS sai da tabela ativa, o contador de **Concluídos** aumenta e o número da requisição entra na lista de concluídas.*
 
